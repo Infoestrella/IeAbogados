@@ -3,8 +3,8 @@
 namespace FacturaScripts\Plugins\IeAbogados\Mod;
 
 use FacturaScripts\Core\Contract\SalesModInterface;
-use FacturaScripts\Core\Model\Base\SalesDocument;
 use FacturaScripts\Core\Tools;
+use FacturaScripts\Core\Model\Base\SalesDocument;
 
 class SalesMod implements SalesModInterface
 {
@@ -31,7 +31,8 @@ class SalesMod implements SalesModInterface
         return [];
     }
 
-    public function newBtnFields(): array{
+    public function newBtnFields(): array
+    {
         return [];
     }
     
@@ -47,7 +48,7 @@ class SalesMod implements SalesModInterface
     {
         $value = empty($model->firstpayment) ? '' : $model->firstpayment;
 
-        return '<div class="col-sm">'
+        return '<div class="col-sm-3 col-md-2 col-lg-3">'
             . '<div class="mb-3">'
             . Tools::trans('first-payment')
             . '<input type="text" name="firstpayment_" value="' . $value . '" class="form-control" maxlength="50"/>'
